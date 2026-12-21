@@ -1,0 +1,135 @@
+{
+  "site": {
+    "name": "Cosmetrics",
+    "title": "Cosmetrics — Intelligence for the Everyday",
+    "description": "Explore Cosmetrics and our AI tools for students. Learn from mistakes with WhyNote and plan your coursework with CourseCanary.",
+    "githubUrl": "https://github.com/ericxmlin/Cosmetrics",
+    "contactUrl": ""
+  },
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "products": "Products",
+    "vision": "Vision",
+    "contact": "Contact",
+    "github": "GitHub",
+    "open": "Open menu",
+    "close": "Close menu",
+    "skip": "Skip to content"
+  },
+  "hero": {
+    "eyebrow": "Applied AI Studio",
+    "heading": "Intelligence for",
+    "secondLine": "the",
+    "highlight": "everyday.",
+    "description": "Cosmetrics builds practical AI tools that help people learn, make decisions, and navigate everyday challenges.",
+    "primary": "Explore products",
+    "secondary": "Discover Cosmetrics",
+    "scroll": "Scroll to explore",
+    "figureNumber": "Fig. 01",
+    "figure": "Orbital field",
+    "pause": "Pause animations",
+    "play": "Resume animations"
+  },
+  "about": {
+    "label": "About",
+    "heading": "Big questions.",
+    "secondLine": "Practical answers.",
+    "intro": "At Cosmetrics, we explore how artificial intelligence can turn everyday challenges into opportunities for progress.",
+    "description": "We’re starting with education, building tools that help students understand their mistakes, navigate coursework, and take control of their learning.",
+    "human": "Human-centered AI",
+    "humanText": "We start with the questions people actually ask, from “Why did I get this wrong?” to “What do I need on the final?”",
+    "practical": "Practical innovation",
+    "practicalText": "An explanation should lead to a useful next step. Our tools turn feedback into a review plan and a syllabus into a schedule.",
+    "explore": "Continuous exploration",
+    "exploreText": "We’re exploring how the same tools that support students today could help people learn new skills and plan their work tomorrow."
+  },
+  "products": {
+    "label": "Products",
+    "heading": "Built for real life.",
+    "secondLine": "Powered by AI."
+  },
+  "whyNote": {
+    "name": "WhyNote",
+    "heading": "Turn mistakes into mastery.",
+    "description": "WhyNote is an AI-powered mistake notebook. It recognizes questions, organizes missed problems, and helps you see where your reasoning went off track.",
+    "feature1": "Question recognition and mistake analysis",
+    "feature2": "Personalized bilingual explanations",
+    "feature3": "A review plan built from your mistakes"
+  },
+  "courseCanary": {
+    "name": "CourseCanary",
+    "heading": "Stay ahead of every course.",
+    "description": "CourseCanary is a personal academic assistant. It turns syllabi, deadlines, and grading requirements into a plan you can follow from the first lecture to the final.",
+    "feature1": "Syllabus analysis and course planning",
+    "feature2": "Grade targets and study recommendations",
+    "feature3": "Assignment reminders across devices"
+  },
+  "vision": {
+    "label": "Vision",
+    "heading": "Education is just",
+    "secondLine": "the beginning.",
+    "description": "We envision a future where intelligent technology works quietly alongside people, helping them understand more, achieve more, and explore what’s possible."
+  },
+  "footer": {
+    "heading": "Let’s explore what’s possible.",
+    "back": "Back to top",
+    "copyright": "All rights reserved."
+  },
+  "whyNoteDemo": {
+    "sample": "Sample exercise",
+    "subject": "Algebra",
+    "topic": "Perfect squares",
+    "question": "Expand",
+    "explanation": "AI explanation",
+    "language": "Explanation language",
+    "feedback": {
+      "english": {
+        "language": "EN",
+        "hint": "Choose an answer above. I’ll check your expansion and suggest when to review it.",
+        "reading": "Recognizing the expression…",
+        "missing": "You missed the middle term. Each x multiplies a 3, so the two cross terms add up to 6x.",
+        "partial": "You counted 3x once. Multiply both ways to get 3x + 3x, giving a middle term of 6x.",
+        "correct": "Exactly right. The two cross terms add up to 6x, and the constant is 3 × 3 = 9."
+      },
+      "chinese": {
+        "language": "中文",
+        "hint": "选择上面的答案，我会检查你的展开式，并为你安排复习计划。",
+        "reading": "正在识别算式…",
+        "missing": "你漏掉了中间项。两个 x 都要与另一个括号里的 3 相乘，所以中间项是 3x + 3x = 6x。",
+        "partial": "你只计算了一次 3x。两个括号交叉相乘会产生两个 3x，合并后中间项就是 6x。",
+        "correct": "完全正确！两个交叉项相加得到 6x，常数项是 3 × 3 = 9。"
+      }
+    },
+    "schedule": "Review plan",
+    "today": "Today",
+    "tomorrow": "Tomorrow",
+    "threeDays": "In 3 days",
+    "week": "In 7 days"
+  },
+  "courseDemo": {
+    "sample": "Sample course",
+    "course": "Calculus I",
+    "progress": "completed",
+    "current": "Current grade",
+    "weight": "Final weight",
+    "target": "Target grade",
+    "required": "Needed on final",
+    "achieved": "Your completed work already meets this target.",
+    "low": "Review the practice set to keep your integration skills sharp.",
+    "high": "Try a timed practice exam and revisit the integrals you miss.",
+    "impossible": "This target requires extra credit. Your maximum course grade is",
+    "calendar": "November",
+    "weekdays": {
+      "mon": "Mon",
+      "tue": "Tue",
+      "wed": "Wed",
+      "thu": "Thu",
+      "fri": "Fri",
+      "sat": "Sat",
+      "sun": "Sun"
+    },
+    "assignment": "Integration worksheet",
+    "quiz": "Calculus quiz"
+  }
+}
